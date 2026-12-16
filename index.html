@@ -7,187 +7,290 @@
 <meta name="description" content="Portfolio of Anushka Srivastava, AI and Data Science student. Machine learning, LLM tools, and data projects.">
 <meta property="og:title" content="Anushka Srivastava | Portfolio">
 <meta property="og:description" content="Career road, projects, research and certifications.">
-<meta name="theme-color" content="#f6f8fc">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e3ddf6'/%3E%3Ctext x='32' y='41' font-size='26' text-anchor='middle' font-family='sans-serif' font-weight='700' fill='%2343377d'%3EAS%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23774D78'/%3E%3Ctext x='32' y='41' font-size='26' text-anchor='middle' font-family='sans-serif' font-weight='700' fill='%23efe6f5'%3EAS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Lora:wght@400;500&display=swap">
 <style>
 :root{
-  --bg:#f6f8fc; --surface:#ffffff; --ink:#262b40; --ink-2:#585f7e; --line:#e1e6f2;
-  --sky:#d6eaf8; --sky-ink:#1f4e79;
-  --lav:#e3ddf6; --lav-ink:#43377d;
-  --mint:#d5f0e4; --mint-ink:#1d5a43;
-  --peach:#fde3d3; --peach-ink:#7a3d1c;
-  --rose:#f9dce7; --rose-ink:#7d2a4a;
-  --accent:#5b6fd6; --on-accent:#ffffff; --road:#d9dff0; --lane:#ffffff;
-  --display:'Bricolage Grotesque','DM Sans',system-ui,sans-serif;
-  --body:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
+  --bg-img:url("assets/background.jpg"); /* your background */
+  --veil:rgba(31,20,36,.6); /* lower .6 to see the image more */
+  --bg:#1f1424;--bg2:#281a2e;--card:#321f39;--line:#4e3556;
+  --ink:#efe6f5;--ink2:#cbb8d4;--accent:#AF8EB1;--accent2:#cdb2d6;--on:#1f1424;
+  --chip:#3f2947;--glow:#3a2543;
+  --h:'Poppins',system-ui,sans-serif;--b:'Lora',Georgia,serif;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#14172a; --surface:#1d2138; --ink:#e8eaf6; --ink-2:#a3a9c9; --line:#2f3556;
-    --sky:#25405a; --sky-ink:#bcdcf5; --lav:#342e5a; --lav-ink:#d6cdf8;
-    --mint:#1f4a3b; --mint-ink:#bfe9d6; --peach:#5a3a2a; --peach-ink:#fbd9c3;
-    --rose:#5a2d41; --rose-ink:#f8cfe0; --accent:#9aa8ff; --on-accent:#14172a;
-    --road:#2a3050; --lane:#3c4570; color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#14172a; --surface:#1d2138; --ink:#e8eaf6; --ink-2:#a3a9c9; --line:#2f3556;
-  --sky:#25405a; --sky-ink:#bcdcf5; --lav:#342e5a; --lav-ink:#d6cdf8;
-  --mint:#1f4a3b; --mint-ink:#bfe9d6; --peach:#5a3a2a; --peach-ink:#fbd9c3;
-  --rose:#5a2d41; --rose-ink:#f8cfe0; --accent:#9aa8ff; --on-accent:#14172a;
-  --road:#2a3050; --lane:#3c4570; color-scheme:dark;
+:root[data-theme=light]{
+  --veil:rgba(244,238,247,.6);
+  --bg:#f4eef7;--bg2:#e9ddee;--card:#faf6fc;--line:#d8c5de;
+  --ink:#2e1d2f;--ink2:#5b4a5c;--accent:#774D78;--accent2:#5a395b;--on:#f7f0fa;
+  --chip:#e9ddee;--glow:#dcc8e3;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--body);-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;font-weight:700;text-wrap:balance}
-p{margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--b);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--veil),var(--veil)),var(--bg-img) center/cover no-repeat}
+h1,h2,h3,.ui{font-family:var(--h)}
+h1,h2,h3,p{margin:0}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
-.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.tone-sky{--t:var(--sky);--ti:var(--sky-ink)}
-.tone-lav{--t:var(--lav);--ti:var(--lav-ink)}
-.tone-mint{--t:var(--mint);--ti:var(--mint-ink)}
-.tone-peach{--t:var(--peach);--ti:var(--peach-ink)}
-.tone-rose{--t:var(--rose);--ti:var(--rose-ink)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.eyebrow{font:600 12px var(--h);letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.title{font:600 clamp(26px,4vw,38px)/1.2 var(--h);margin:6px 0 10px}
+.title em{font-style:normal;color:var(--accent)}
+.sub{color:var(--ink2);max-width:60ch}
 
-.topbar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:16px;height:56px}
-.brand{font:700 17px var(--display);text-decoration:none;background:var(--lav);color:var(--lav-ink);width:36px;height:36px;border-radius:10px;display:grid;place-items:center}
-.bar nav{display:flex;gap:4px;margin-left:auto;flex-wrap:nowrap}
-.bar nav a{white-space:nowrap}
-.bar nav a{font-size:14px;text-decoration:none;color:var(--ink-2);padding:6px 10px;border-radius:8px}
-.bar nav a:hover{background:var(--surface);color:var(--ink)}
-.theme{white-space:nowrap;font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer}
-.theme:hover{border-color:var(--accent)}
-
-.profile{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:20px}
-.cover{height:clamp(120px,22vw,220px);background-color:var(--sky);background-size:cover;background-position:center;
-  background-image:radial-gradient(circle at 18% 35%,var(--lav) 0 17%,transparent 17.5%),radial-gradient(circle at 78% 65%,var(--mint) 0 21%,transparent 21.5%),radial-gradient(circle at 56% 22%,var(--peach) 0 9%,transparent 9.5%)}
-.cover.has-img{background-image:var(--cover-img)}
-.profile-body{padding:0 clamp(16px,3vw,28px) 24px}
-.avatar{width:clamp(88px,14vw,132px);aspect-ratio:1;border-radius:50%;border:5px solid var(--surface);margin-top:calc(-1 * clamp(44px,7vw,66px));background:var(--lav);color:var(--lav-ink);display:grid;place-items:center;font:700 clamp(28px,5vw,44px) var(--display);overflow:hidden}
-.avatar img{width:100%;height:100%;object-fit:cover;display:block}
-.profile h1{font-size:clamp(28px,5vw,40px);margin-top:12px}
-.headline{color:var(--ink-2);font-size:18px;margin-top:2px}
-.meta{font-family:var(--mono);font-size:13px;color:var(--ink-2);margin-top:4px}
-.about{max-width:62ch;margin-top:14px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.chip{font-size:13px;font-weight:500;padding:4px 12px;border-radius:99px;background:var(--t);color:var(--ti)}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.btn{display:inline-flex;align-items:center;gap:6px;font:500 15px var(--body);text-decoration:none;padding:10px 18px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:600 18px var(--h);text-decoration:none}
+.logo b{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on);display:grid;place-items:center;font-size:14px}
+nav{margin-left:auto;display:flex;gap:22px}
+nav a{font:500 14px var(--h);text-decoration:none;color:var(--ink2);padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--ink);border-color:var(--accent)}
+.tbtn{font:500 13px var(--h);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:7px 14px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:8px;font:500 15px var(--h);text-decoration:none;padding:12px 24px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .btn:hover{border-color:var(--accent)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.p{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on);border:0}
+.btn.s{padding:8px 16px;font-size:13px}
 
-section.block{margin-top:56px;scroll-margin-top:72px}
-.block-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.block-head h2{font-size:clamp(24px,4vw,32px)}
-.hint{font-family:var(--mono);font-size:13px;color:var(--ink-2)}
-.road{position:relative;margin-top:12px}
-.road svg{display:block;position:absolute;inset:0}
-.road .node{fill:var(--surface);stroke:var(--line);stroke-width:3;transition:fill .3s,stroke .3s}
-.road .node.reached{fill:var(--t);stroke:var(--ti)}
-.stop{position:absolute;transform:translateY(-50%);background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);opacity:.5;transition:opacity .3s,border-color .2s,transform .2s}
-.stop.reached{opacity:1}
-a.stop:hover{border-color:var(--ti);transform:translateY(calc(-50% - 3px))}
-.stop .date{align-self:flex-start;font:500 12px var(--mono);background:var(--t);color:var(--ti);padding:2px 10px;border-radius:99px;margin-bottom:4px}
-.stop strong{font:700 17px/1.25 var(--display)}
-.stop .sub{font-size:14px;color:var(--ink-2);line-height:1.45}
-.stop .go{font-size:13px;font-weight:500;color:var(--ti);margin-top:6px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:64px 0 72px}
+.hello{font:600 13px var(--h);letter-spacing:.25em;color:var(--accent)}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.1;margin:10px 0 6px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.role{font:500 20px var(--h);margin-bottom:14px}
+.hero p.sub{margin-bottom:24px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.social{margin-top:24px}
+.social a{font:500 13px var(--h);text-decoration:none;border:1px solid var(--accent2);color:var(--ink);padding:7px 16px;border-radius:99px}
+.social a:hover{background:var(--accent);color:var(--on)}
+.photo{position:relative;justify-self:center;width:min(380px,80vw);aspect-ratio:1;display:grid;place-items:center}
+.photo::before{content:"";position:absolute;inset:-6% -10% -6% -4%;background:var(--glow);border-radius:58% 42% 55% 45%/48% 58% 42% 52%}
+.ring{position:relative;width:86%;aspect-ratio:1;border-radius:50%;border:5px solid var(--accent);background:var(--bg2);overflow:hidden;display:grid;place-items:center;font:700 72px var(--h);color:var(--accent)}
+.ring img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px;min-width:0}
-.card.todo{border-style:dashed}
-.card .kind{align-self:flex-start;font:500 12px var(--mono);background:var(--t);color:var(--ti);padding:2px 10px;border-radius:99px}
-.card h3{font-size:18px;margin-top:6px}
-.card .small{font-size:14px;color:var(--ink-2)}
-.card a{font-size:14px;font-weight:500;color:var(--accent)}
-.contact{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,28px);margin-top:18px}
-.contact p{max-width:60ch}
-.contact .mail{font:500 16px var(--mono);margin-top:10px;user-select:all;word-break:break-all}
-footer{margin-top:64px;padding-block:28px;border-top:1px solid var(--line);color:var(--ink-2);font-size:14px}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.blob{width:min(320px,80vw);aspect-ratio:1;justify-self:center;background:var(--glow);border-radius:58% 42% 55% 45%/48% 58% 42% 52%;display:grid;place-items:center;overflow:hidden}
+.blob img{width:88%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid var(--accent)}
+.about{grid-template-columns:.85fr 1.15fr;align-items:start}
+.about .left{display:flex;flex-direction:column;gap:18px;align-items:center}
+.now{width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.now h3{font:600 12px var(--h);letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.now li{font:400 14px/1.5 var(--h);color:var(--ink2);margin:4px 0}
+.now ul{margin:0;padding-left:18px}
+.now b{color:var(--ink);font-weight:500}
+.bio p+p{margin-top:12px}
+.bio .lead{font:500 19px/1.5 var(--h);color:var(--ink);margin-bottom:14px}
+.bio .lead em{font-style:normal;color:var(--accent)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:22px 0}
+.fact{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.fact i{font-style:normal;flex:none;width:38px;height:38px;border-radius:10px;background:var(--chip);color:var(--accent);display:grid;place-items:center;font:700 13px var(--h)}
+.fact small{display:block;font:400 12px var(--h);color:var(--ink2)}
+.fact span{font:500 14px/1.3 var(--h)}
+.hl{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:8px}
+.hl li{position:relative;padding-left:22px;font-size:15px;color:var(--ink2)}
+.hl li::before{content:"";position:absolute;left:2px;top:.6em;width:9px;height:9px;border-radius:3px;background:var(--accent);transform:rotate(45deg)}
+.hl b{color:var(--ink);font-family:var(--h);font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat b{display:block;font:700 26px var(--h);color:var(--accent)}
+.stat span{font:400 13px var(--h);color:var(--ink2)}
 
-.back{display:inline-block;margin-top:20px;font-size:15px;font-weight:500;color:var(--ink-2);text-decoration:none}
-.back:hover{color:var(--ink)}
-.page-head{background:var(--t);color:var(--ti);border-radius:20px;padding:clamp(20px,4vw,36px);margin-top:14px}
-.page-head .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.pill{font:500 12px var(--mono);background:var(--surface);color:var(--ink);padding:3px 12px;border-radius:99px}
-.pill.todo{border:1px dashed var(--ti);background:transparent;color:var(--ti)}
-.page-head h1{font-size:clamp(30px,6vw,48px);margin-top:12px}
-.lead{max-width:64ch;margin-top:12px;font-size:17px}
-.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.draft{margin-top:14px;font-size:14px;background:var(--surface);color:var(--ink);border:1px dashed var(--ti);border-radius:12px;padding:8px 12px;max-width:64ch}
-.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
-.metric{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.metric b{display:block;font:700 28px var(--display);color:var(--ti)}
-.metric span{font-size:13px;color:var(--ink-2)}
-.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:36px}
-.grid h2{font-size:22px}
-.flow{list-style:none;margin:14px 0 0;padding:0}
-.flow li:not(:last-child)::after{content:"\2193";display:block;text-align:center;color:var(--ink-2);line-height:22px}
-.step{width:100%;display:flex;align-items:center;gap:12px;text-align:left;font:500 16px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer}
-.step:hover{border-color:var(--ti)}
-.step .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--t);color:var(--ti);display:grid;place-items:center;font:700 13px var(--mono)}
-.step .name{flex:1;min-width:0}
-.step.active{background:var(--t);border-color:var(--ti);color:var(--ti)}
-.step.active .n{background:var(--surface)}
-.badge{font:500 11px var(--mono);padding:2px 8px;border-radius:99px;background:var(--bg);color:var(--ink-2);border:1px solid var(--line)}
-.badge.built{background:var(--mint);color:var(--mint-ink);border-color:transparent}
-.side{display:flex;flex-direction:column;gap:16px;position:sticky;top:76px}
-.detail{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
-.detail .count{font:500 12px var(--mono);color:var(--ink-2)}
-.detail h3{font-size:20px;margin-top:4px}
-.detail p{margin-top:8px}
-.detail ul{margin:10px 0 0;padding-left:20px;color:var(--ink-2)}
-.detail li+li{margin-top:4px}
-.stack{background:var(--t);color:var(--ti);border-radius:16px;padding:18px 20px}
-.stack h3{font-size:18px}
-.stack .chips{margin-top:12px}
-.stack .chip{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
-.pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:48px}
-.pn a{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;display:flex;flex-direction:column;gap:2px;min-width:0}
-.pn a:hover{border-color:var(--accent)}
-.pn small{font:500 12px var(--mono);color:var(--ink-2)}
-.pn .next{text-align:right}
-@media (max-width:820px){
-  .grid{grid-template-columns:minmax(0,1fr)}
-  .side{position:static}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 13px var(--h);background:var(--chip);color:var(--ink);padding:5px 14px;border-radius:99px;border:1px solid var(--line)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:28px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;align-items:center;gap:12px;font:500 16px var(--h)}
+.skill i{font-style:normal;width:38px;height:38px;border-radius:10px;background:var(--chip);color:var(--accent);display:grid;place-items:center;font:700 14px var(--h)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card:hover{border-color:var(--accent)}
+.kind{align-self:flex-start;font:600 11px var(--h);letter-spacing:.08em;text-transform:uppercase;background:var(--chip);color:var(--accent);padding:3px 12px;border-radius:99px}
+.card h3{font-size:19px;line-height:1.3}
+.date{font:500 13px var(--h);color:var(--ink2)}
+.card p{font-size:15px;color:var(--ink2)}
+.met{display:flex;flex-wrap:wrap;gap:8px}
+.met div{background:var(--bg2);border-radius:10px;padding:6px 12px;font:400 12px var(--h);color:var(--ink2)}
+.met b{display:block;font:600 15px var(--h);color:var(--accent)}
+details{border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;font:500 14px var(--h);color:var(--accent)}
+details ol{margin:10px 0 0;padding-left:20px;font-size:14px;color:var(--ink2)}
+details li+li{margin-top:8px}
+details li b{color:var(--ink);font-family:var(--h);font-weight:500}
+.badge{font:500 10px var(--h);background:var(--chip);color:var(--accent);padding:1px 8px;border-radius:99px;margin-left:6px}
+
+.tl{position:relative;margin-top:32px;padding-left:28px}
+.tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.ev{position:relative;margin-bottom:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.ev::before{content:"";position:absolute;left:-28px;top:20px;width:16px;height:16px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.ev .date{display:block;margin-bottom:2px}
+.ev strong{font:600 17px var(--h)}
+.ev p{font-size:15px;color:var(--ink2)}
+
+.contact{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,4vw,44px);margin-top:24px}
+.mail{font:500 18px var(--h);margin:14px 0 20px;word-break:break-all}
+footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--ink2);font:400 14px var(--h)}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent2),var(--accent));z-index:60}
+nav a.active{color:var(--ink);border-color:var(--accent)}
+.hero{position:relative}
+.cur{display:inline-block;width:2px;height:1em;background:var(--accent);margin-left:3px;vertical-align:-.12em;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.flip{position:relative;width:86%;aspect-ratio:1;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.4,.2,.2,1)}
+.flip.has-back{cursor:pointer}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face .ring{width:100%}
+.face.back{transform:rotateY(180deg)}
+.flip.on{transform:rotateY(180deg)}
+@media(hover:hover){.flip.has-back:hover{transform:rotateY(180deg)}.flip.has-back.on:hover{transform:rotateY(0)}}
+.tap{display:none;position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);font:500 12px var(--h);background:var(--card);border:1px solid var(--line);color:var(--ink2);padding:3px 14px;border-radius:99px;white-space:nowrap}
+.has-back~.tap{display:block}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.fbtn{font:500 14px var(--h);background:var(--card);color:var(--ink2);border:1px solid var(--line);border-radius:99px;padding:7px 18px;cursor:pointer;transition:.2s}
+.fbtn:hover{border-color:var(--accent);color:var(--ink)}
+.fbtn.on{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.card.hide{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.card{transition:border-color .2s,box-shadow .25s}
+.card:hover{box-shadow:0 14px 34px -14px rgba(0,0,0,.45)}
+.skill{transition:transform .25s,border-color .25s}
+.skill:hover{transform:translateY(-5px) rotate(-1deg);border-color:var(--accent)}
+.skill:hover i{background:var(--accent);color:var(--on)}
+.fact,.stat,.ev{transition:transform .25s,border-color .25s}
+.fact:hover,.stat:hover,.ev:hover{transform:translateY(-3px);border-color:var(--accent)}
+.btn,.social a{transition:transform .2s,background .2s,border-color .2s}
+.btn:hover,.social a:hover{transform:translateY(-2px)}
+.blob{transition:border-radius 1.2s ease}
+.blob:hover{border-radius:42% 58% 45% 55%/58% 42% 52% 48%}
+.photo::before{animation:morph 12s ease-in-out infinite}
+@keyframes morph{50%{border-radius:42% 58% 45% 55%/58% 42% 52% 48%}}
+#top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--accent);font:600 18px var(--h);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;z-index:40}
+#top.show{opacity:1;pointer-events:auto;transform:none}
+#top:hover{background:var(--accent);color:var(--on)}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.photo::before{animation:none}.cur{animation:none}.flip{transition:none}}
+#chr{position:fixed;top:0;left:0;width:110px;z-index:35;cursor:pointer;will-change:transform;-webkit-tap-highlight-color:transparent}
+#chr .img{display:block;width:100%;aspect-ratio:1/2;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 6px 6px rgba(0,0,0,.25))}
+#chr .img:not([src]){visibility:hidden}
+#chr .img.pop{animation:pop .3s ease-out}
+#chr .bub{position:absolute;bottom:calc(100% + 4px);right:0;transform:scale(.85);transform-origin:100% 100%;white-space:nowrap;background:var(--card);color:var(--ink);border:1px solid var(--accent);border-radius:14px;padding:6px 14px;font:500 13px var(--h);opacity:0;pointer-events:none;transition:.25s}
+#chr .bub::after{content:"";position:absolute;top:100%;right:26px;border:6px solid transparent;border-top-color:var(--accent)}
+#chr.L .bub{right:auto;left:0;transform-origin:0 100%}
+#chr.L .bub::after{right:auto;left:26px}
+#chr .bub.on{opacity:1;transform:scale(1)}
+#chr .img{transform-origin:50% 100%}
+#chr.mv .img,#chr.act-walk .img{animation:sway .42s ease-in-out infinite alternate}
+#chr.mv .fig,#chr.act-walk .fig{animation:hop .42s ease-in-out infinite alternate}
+#chr.jump .fig{animation:jmp .5s ease-out}
+@keyframes sway{from{transform:rotate(-4deg) translateX(-2px)}to{transform:rotate(4deg) translateX(2px)}}
+@keyframes hop{from{margin-top:0}to{margin-top:-6px}}
+@keyframes jmp{40%{margin-top:-22px}}
+@keyframes pop{from{opacity:.4;transform:scale(.94)}to{opacity:1;transform:none}}
+.stn{display:block;width:110px;height:215px;pointer-events:none}
+.stn.side{position:absolute;right:0;top:36px}
+section .wrap{position:relative}
+.pcol{display:flex;flex-direction:column;align-items:center;justify-self:center}
+@media(max-width:560px){#chr{width:72px}.stn{height:150px;width:72px}#chr .bub{font-size:12px;padding:5px 11px}}
+@media(prefers-reduced-motion:reduce){#chr *{animation:none!important}}
+.intro-on{overflow:hidden}
+#intro{position:fixed;inset:0;z-index:100;background:#1c1020 var(--bg-img) center/cover no-repeat;display:grid;place-items:center;overflow:hidden;transition:opacity .5s .6s}
+#intro .shade{position:absolute;inset:0;background:rgba(28,16,32,.55)}
+#intro .ibox{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:20px;transform-origin:50% 38%;transition:transform 1.2s cubic-bezier(.6,0,.2,1),opacity .8s ease .2s}
+#intro .istage{position:relative;animation:flt 3.2s ease-in-out infinite alternate}
+#intro .ichar{display:block;height:min(46vh,380px);width:auto;aspect-ratio:1/2;object-fit:contain;object-position:50% 100%;transform-origin:50% 100%;filter:drop-shadow(0 12px 18px rgba(0,0,0,.45))}
+#intro .ichar.walking{animation:sway .42s ease-in-out infinite alternate}
+#intro .ibub{position:absolute;top:-4px;left:50%;transform:translate(-50%,-100%) scale(.85);white-space:nowrap;background:var(--card);color:var(--ink);border:1px solid var(--accent);border-radius:14px;padding:6px 14px;font:500 14px var(--h);opacity:0;transition:.25s}
+#intro .ibub::after{content:"";position:absolute;top:100%;left:50%;margin-left:-6px;border:6px solid transparent;border-top-color:var(--accent)}
+#intro .ibub.on{opacity:1;transform:translate(-50%,-100%) scale(1)}
+@keyframes flt{to{transform:translateY(-10px)}}
+#intro .kick{font:600 12px var(--h);letter-spacing:.3em;text-transform:uppercase;color:#cdb2d6}
+#intro .itext{font:500 clamp(18px,3vw,24px) var(--h);color:#efe6f5}
+#intro .ibtn{font:600 17px var(--h);border:0;border-radius:99px;padding:14px 34px;cursor:pointer;color:#2a1a2f;background:linear-gradient(135deg,#cdb2d6,#AF8EB1);box-shadow:0 0 0 0 rgba(175,142,177,.5);animation:ring 2.2s ease-out infinite;transition:transform .2s}
+#intro .ibtn:hover{transform:scale(1.07)}
+@keyframes ring{to{box-shadow:0 0 0 16px rgba(175,142,177,0)}}
+#intro.go{opacity:0;pointer-events:none}
+#intro.go .ibox{transform:scale(8);opacity:0}
+#intro.go .collage{transform:scale(1.9);filter:blur(16px)}
+body.entered #app,body.entered header{animation:enter .9s .5s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes enter{from{transform:scale(.9);opacity:0}}
+@media(prefers-reduced-motion:reduce){#intro,#intro *{animation:none!important;transition:none!important}body.entered #app,body.entered header{animation:none}}
+body{overflow-x:hidden}
+#cur{position:fixed;top:0;left:0;width:32px;height:32px;border:1.5px solid var(--accent);border-radius:50%;pointer-events:none;z-index:200;opacity:0;transition:width .2s,height .2s,margin .2s,background .2s,opacity .3s}
+#cur.big{width:54px;height:54px;margin:-11px 0 0 -11px;background:color-mix(in srgb,var(--accent) 20%,transparent)}
+.hero>*{position:relative;z-index:1}
+.hero>.hcv{position:absolute;z-index:0;pointer-events:none;top:0;width:100vw;height:100%}
+.card .chip{cursor:pointer;transition:.2s}
+.card .chip:hover{border-color:var(--accent);color:var(--accent)}
+.card.thide{display:none}
+.mail{cursor:copy}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--card);color:var(--ink);border:1px solid var(--accent);border-radius:99px;padding:9px 20px;font:500 14px var(--h);opacity:0;pointer-events:none;transition:.3s;z-index:150}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#cmd{position:fixed;inset:0;z-index:150;background:rgba(20,10,24,.6);backdrop-filter:blur(4px);display:none;align-items:flex-start;justify-content:center;padding-top:14vh}
+#cmd.on{display:flex}
+#cmd .box{width:min(520px,92vw);background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+#cmd input{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);font:500 16px var(--h);padding:16px 18px;outline:0}
+#cmd ul{list-style:none;margin:0;padding:6px;max-height:50vh;overflow:auto}
+#cmd li{padding:10px 14px;border-radius:10px;font:500 14px var(--h);color:var(--ink2);cursor:pointer}
+#cmd li.sel{background:var(--chip);color:var(--ink)}
+@media(max-width:700px){#kbtn{display:none}}
+#lchars{position:absolute;inset:0;transition:transform 1.2s cubic-bezier(.6,0,.2,1),opacity .8s}
+#intro.go #lchars{transform:scale(1.6);opacity:0}
+#lchars .lc{position:absolute;width:var(--w);scale:.6;opacity:0;transition:opacity .6s,scale .6s cubic-bezier(.3,1.5,.5,1);cursor:pointer;transform-origin:50% 100%}
+#lchars .lc.on{scale:1;opacity:1}
+#lchars .lc img{display:block;width:100%;height:auto;user-select:none;filter:drop-shadow(0 8px 10px rgba(0,0,0,.4));animation:lcbob var(--t) ease-in-out var(--dl) infinite alternate;transform-origin:50% 100%}
+#lchars .lc.pace .lcw{animation:lcpace calc(var(--t) * 5) linear var(--dl) infinite}
+#lchars .lc.pace img{animation:sway .45s ease-in-out infinite alternate}
+#lchars .lc.hop .lcw{animation:lchop calc(var(--t) * 3) ease-out var(--dl) infinite}
+#lchars .lc.sway img{animation:lcsway var(--t) ease-in-out var(--dl) infinite alternate}
+#lchars .lc.hit{animation:lcjump .6s ease-out}
+@keyframes lcbob{to{transform:translateY(-9px)}}
+@keyframes lcsway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@keyframes lcpace{0%{transform:translateX(calc(var(--r) * -1)) scaleX(1)}49%{transform:translateX(var(--r)) scaleX(1)}50%{transform:translateX(var(--r)) scaleX(-1)}99%{transform:translateX(calc(var(--r) * -1)) scaleX(-1)}100%{transform:translateX(calc(var(--r) * -1)) scaleX(1)}}
+@keyframes lchop{0%,60%,100%{transform:none}75%{transform:translateY(-28px)}85%{transform:none}92%{transform:translateY(-8px)}}
+@keyframes lcjump{40%{transform:translateY(-30px) scale(1.12)}}
+@media(max-width:820px){
+  .hero,.about{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .pcol{order:-1}
+  nav{gap:12px}
 }
-@media (max-width:520px){
-  .bar nav a{padding:6px 5px;font-size:13px}
-  .bar{gap:6px}
-  .theme{padding:6px 10px}
+@media(max-width:560px){
+  nav a:nth-child(n+4){display:none}
+  .stats{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
 }
-@media (prefers-reduced-motion: reduce){
-  *{transition:none!important}
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
-<header class="topbar">
+<body class="intro-on">
+<div id="intro" role="dialog" aria-label="Welcome">
+  <div class="shade"></div>
+  <div id="lchars" aria-hidden="true"></div>
+  <div class="ibox" id="ibox">
+    <p class="kick">Anushka Srivastava</p>
+    <p class="itext">Click to know about me</p>
+    <button class="ibtn" id="dive" type="button">Let's dive in &rarr;</button>
+  </div>
+</div>
+<div id="prog"></div>
+<div id="toast" role="status"></div>
+<div id="cmd" role="dialog" aria-label="Command menu"><div class="box"><input id="cin" placeholder="Jump to a section or action..." autocomplete="off"><ul id="clist"></ul></div></div>
+<header>
   <div class="wrap bar">
-    <a class="brand" href="#/home" aria-label="Home">AS</a>
+    <a class="logo" href="#home"><b>AS</b>Anushka</a>
     <nav aria-label="Sections">
-      <a href="#/journey">Journey</a>
-      <a href="#/certs">Certificates</a>
-      <a href="#/contact">Contact</a>
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#certs">Certificates</a><a href="#contact">Contact</a>
     </nav>
-    <button class="theme" id="themeBtn" type="button">Dark</button>
+    <button class="tbtn" id="kbtn" type="button" aria-label="Open command menu">Ctrl K</button>
+    <button class="tbtn" id="theme" type="button">Light</button>
   </div>
 </header>
-<main class="wrap" id="app"></main>
+
+<main id="app"></main>
 <footer><div class="wrap" id="foot"></div></footer>
+<div id="chr" aria-hidden="true"><div class="bub" id="bub"></div><div class="fig" id="fig"><img id="cimg" class="img" alt=""></div></div>
+<button id="top" type="button" aria-label="Back to top">&uarr;</button>
 
 <script>
-/* ==========================================================================
-   EDIT THIS BLOCK. Everything shown on the site comes from DATA.
-   - Leave a link or image as "" to hide it.
-   - Items marked todo:true show a dashed "placeholder" look. Remove todo when real.
-   - Put images in an assets/ folder: assets/photo.jpg, assets/cover.jpg, assets/resume.pdf
-   ========================================================================== */
 const DATA = {
   profile: {
     name: "Anushka Srivastava",
@@ -196,471 +299,541 @@ const DATA = {
     about: "B.Tech student at Ramrao Adik Institute of Technology, D. Y. Patil University. I build machine learning systems and LLM tools, and I like working close to the data.",
     skills: ["Python", "SQL", "PostgreSQL", "Machine learning", "LLMs"],
     photo: "assets/photo.jpg",
-    cover: "assets/cover.jpg",
+    animated: "assets/photo-animated.png",
     resume: "assets/resume.pdf",
     email: "anushkasri144@gmail.com",
-    linkedin: "https://www.linkedin.com/in/anushka-srivastava-a4b024287/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BChne3d5vT8iahTlYq3plYg%3D%3D",
+    linkedin: "https://www.linkedin.com/in/anushka-srivastava-a4b024287/",
     github: "https://github.com/anushkaSri-04"
   },
-
-  /* The road, in order from top to bottom. A stop with a page opens #/p/<id>. */
   stops: [
-    { id: "btech", date: "Aug 2023", title: "B.Tech begins", sub: "AI & Data Science at RAIT, D. Y. Patil University", tone: "sky" },
-    { id: "hackathon", date: "30-hour hackathon, March 2025", title: "iDEA Hackathon - Presented by Union Bank", sub: "Semi-Finalists", tone: "peach", page: true },
-    { id: "credit-scoring", date: "Project", title: "Credit scoring", sub: "Stacked ensemble on Lending Club loans", tone: "lav", page: true },
-    { id: "bluestock", date: "Sept - Oct 2025", title: "SDE intern, Bluestock Fintech", sub: "Python, Django, PostgreSQL", tone: "mint", page: true },
-    { id: "research", date: "Research", title: "Research paper", sub: "Generative AI with a speech focus", tone: "rose", page: true },
-    { id: "jobhunt", date: "Oct 2026 - Nov 2026", title: "JobHunt", sub: "Personal job search and skill-matching system", tone: "lav", page: true },
-    { id: "mcp-devmate", date: "Oct 2026 - now", title: "MCP DevMate AI", sub: "Coding assistant on a local MCP server", tone: "peach", page: true },
-    { id: "graduation", date: "June 2027", title: "Graduation", sub: "B.Tech, AI & Data Science", tone: "sky" }
-],
-
-  pages: {
-    "hackathon": {
-    kind: "Hackathon",
-    title: "iDEA Hackathon - Presented by Union Bank",
-    duration: "30-hour hackathon, March 2025",
-    description: "Loan eligibility prediction for people with little or no credit history. The model predicts loan approval from everyday financial signals instead of a credit score: UPI transaction frequency, rent payments, job stability and mobile recharge patterns. Built and presented during the 30-hour iDEA Hackathon presented by Union Bank, where the project was selected.",
-    metrics: [],
-    steps: [
-        { title: "Problem", text: "Many people have no credit score or credit card, so banks cannot judge them with traditional scoring. The goal was to predict loan approval from other evidence of financial behavior." },
-        { title: "Solution", text: "A machine learning model that reads alternative indicators such as UPI activity, rent payments, job stability and mobile recharge patterns, and predicts whether a loan should be approved." },
-        {title: "Feature Engineering", text: "Raw signals were turned into features that help separate likely repayers from risky applicants."},
-        {title: "Model Comparison", text: "Rnadom Forest,SVM,XGBoost were trained and compared to find the mose accurate model."},
-        {title: "Hackathon build and pitch", text: "Built within the 30-hour coding session and presented at the iDEA Hackathon by Union Bank."}
-    ],
-    stack: ["Python", "Machine learning", "Random Forest", "SVM", "XGBoost"],
-    links: []
-    },
-
-
-    "credit-scoring": {
-      kind: "Project",
-      title: "Behavior-based credit scoring",
-      duration: "Sept 2026",
-      durationTodo: true,
-      description: "A credit scoring model that predicts loan outcomes from repayment behavior instead of application data. A stacked ensemble of XGBoost, CatBoost, LightGBM and an ANN, with SHAP feature pruning and Optuna tuning to push AUC as high as possible.",
-      metrics: [
-        { value: "0.7235", label: "Test ROC-AUC" },
-        { value: "0.9072", label: "Test PR-AUC" },
-        { value: "45 of 65", label: "Features kept after SHAP" },
-        { value: "1.35M", label: "Loans in the processed data" },
-        { value: "0.694", label: "Thin-file AUC, Home Credit" }
-      ],
+    { date: "Aug 2023", title: "B.Tech begins", sub: "AI & Data Science at RAIT, D. Y. Patil University" },
+    { date: "30-hour hackathon, March 2025", title: "iDEA Hackathon - Presented by Union Bank", sub: "Semi-Finalists" },
+    { date: "Project", title: "Credit scoring", sub: "Stacked ensemble on Lending Club loans" },
+    { date: "Research", title: "Research paper", sub: "Generative AI with a speech focus" },
+    { date: "Oct 2026 - Nov 2026", title: "JobHunt", sub: "Personal job search and skill-matching system" },
+    { date: "Oct 2026 - Nov 2026", title: "MCP DevMate AI", sub: "A read-only Python GitHub repository coding assistant on a local MCP server" },
+    { date: "June 2027", title: "Graduation", sub: "B.Tech, AI & Data Science" }
+  ],
+  projects: [
+    {
+      kind: "Hackathon", title: "iDEA Hackathon - Presented by Union Bank", duration: "30-hour hackathon, March 2025",
+      description: "Loan eligibility prediction for people with little or no credit history. The model predicts loan approval from everyday financial signals instead of a credit score: UPI transaction frequency, rent payments, job stability and mobile recharge patterns. Built and presented during the 30-hour iDEA Hackathon presented by Union Bank, where the project was selected.",
       steps: [
-        { title: "Data and framing", text: "The model uses Lending Club loans. The processed set has 1,348,099 rows and 65 behavior features. It has no application-time fields such as grade, income or purpose, so this is behavior scoring, not application scoring.",
-          points: ["Class weights (balanced) handle the imbalance.", "SMOTE was tried but ran too slowly at this size."] },
-        { title: "Feature pruning with SHAP", text: "SHAP ranks every feature by importance. Dropping the bottom 20 left 45 features and held performance. Dropping 25 or 30 caused a real decline.",
-          points: ["Best pruned result: Test ROC-AUC 0.7236 on 45 features."] },
-        { title: "Base learners", text: "XGBoost, CatBoost, LightGBM and an ANN are trained on the same features. Each one picks up different patterns in the data." },
-        { title: "Tuning with Optuna", text: "Optuna searches hyperparameters for the three tree models. Tuning on its own gave little gain. Combined with pruning it produced the best result." },
-        { title: "Meta-learner", text: "A logistic regression learns how to weigh the base models. It trains on their validation-set predictions and is scored on the test set." },
-        { title: "Ablations and a quantum test", text: "Nine ablations stayed at or below the 0.723 ceiling, including WOE binning, extra learners, interaction features, SMOTE and TabNet. A simulated quantum classifier built with PennyLane lowered the stack's score (0.7088 against 0.7222 on a matched subsample)." }
+        ["Problem", "Many people have no credit score or credit card, so banks cannot judge them with traditional scoring. The goal was to predict loan approval from other evidence of financial behavior."],
+        ["Solution", "A machine learning model that reads alternative indicators such as UPI activity, rent payments, job stability and mobile recharge patterns, and predicts whether a loan should be approved."],
+        ["Feature Engineering", "Raw signals were turned into features that help separate likely repayers from risky applicants."],
+        ["Model Comparison", "Random Forest, SVM and XGBoost were trained and compared to find the most accurate model."],
+        ["Hackathon build and pitch", "Built within the 30-hour coding session and presented at the iDEA Hackathon by Union Bank."]
+      ],
+      stack: ["Python", "Machine learning", "Random Forest", "SVM", "XGBoost"], links: []
+    },
+    {
+      kind: "Project", title: "Behavior-based credit scoring", duration: "Sept 2026",
+      description: "A credit scoring model that predicts loan outcomes from repayment behavior instead of application data. A stacked ensemble of XGBoost, CatBoost, LightGBM and an ANN, with SHAP feature pruning and Optuna tuning to push AUC as high as possible.",
+      metrics: [["0.7235", "Test ROC-AUC"], ["0.9072", "Test PR-AUC"], ["45 of 65", "Features kept after SHAP"], ["1.35M", "Loans in the processed data"], ["0.694", "Thin-file AUC, Home Credit"]],
+      steps: [
+        ["Data and framing", "The model uses Lending Club loans. The processed set has 1,348,099 rows and 65 behavior features. It has no application-time fields such as grade, income or purpose, so this is behavior scoring, not application scoring. Class weights (balanced) handle the imbalance. SMOTE was tried but ran too slowly at this size."],
+        ["Feature pruning with SHAP", "SHAP ranks every feature by importance. Dropping the bottom 20 left 45 features and held performance. Dropping 25 or 30 caused a real decline. Best pruned result: Test ROC-AUC 0.7236 on 45 features."],
+        ["Base learners", "XGBoost, CatBoost, LightGBM and an ANN are trained on the same features. Each one picks up different patterns in the data."],
+        ["Tuning with Optuna", "Optuna searches hyperparameters for the three tree models. Tuning on its own gave little gain. Combined with pruning it produced the best result."],
+        ["Meta-learner", "A logistic regression learns how to weigh the base models. It trains on their validation-set predictions and is scored on the test set."],
+        ["Ablations and a quantum test", "Nine ablations stayed at or below the 0.723 ceiling, including WOE binning, extra learners, interaction features, SMOTE and TabNet. A simulated quantum classifier built with PennyLane lowered the stack's score (0.7088 against 0.7222 on a matched subsample)."]
       ],
       stack: ["Python", "scikit-learn", "XGBoost", "CatBoost", "LightGBM", "ANN", "SHAP", "Optuna", "PennyLane", "Jupyter"],
-      links: [{ label: "Code on GitHub", url: "https://github.com/anushkaSri-04/Behavior-Based-Alternative-Credit-Scoring" }]
+      links: [["Code on GitHub", "https://github.com/anushkaSri-04/Behavior-Based-Alternative-Credit-Scoring"]]
     },
-
-    "bluestock": {
-      kind: "Internship",
-      title: "SDE intern at Bluestock Fintech",
-      duration: "Sept - Oct 2025",
-      description: "Software development internship working with Python, Django, PostgreSQL and REST APIs. I built the company's database to its requirements and wrote the queries that pull information out of it.",
-      draft: "Draft. Replace these steps with what you actually built and the outcomes.",
-      /*metrics: [],*/
+    {
+      kind: "Research paper", title: "Emotion Detection Using Conditional GANs (cGAN)", duration: "Aug 2025 · Published on arXiv",
+      description: "A deep learning approach to emotion detection using Conditional Generative Adversarial Networks. Instead of relying on a single data type, the paper explores a multimodal framework that integrates text, audio and facial expressions, using a cGAN to generate synthetic emotion-rich data and improve classification accuracy.",
+      metrics: [["28,709", "FER-2013 images"], ["5.07", "Generator score"], ["0.18", "Discriminator score"]],
       steps: [
-        { title: "Requirements", text: "Turned the company's requirements into a database structure." },
-        { title: "Database build", text: "Built the database in PostgreSQL using SQL and PL/SQL." },
-        { title: "Queries", text: "Wrote queries to extract the information the team needed from the database." },
-        { title: "Application layer", text: "Worked with Python, Django and REST APIs around the data." }
+        ["Problem", "Unimodal emotion detection relies on a single data type and misses nuance. The paper asks whether combining text, audio and facial expressions can improve emotion recognition."],
+        ["Related work", "Builds on traditional unimodal emotion-recognition techniques and on generative adversarial networks for data generation."],
+        ["Method", "A conditional GAN is trained to generate synthetic emotion-rich data across modalities, improving classification accuracy."],
+        ["Experiments", "Evaluated on facial-expression data from FER-2013 (28,709 images) and compared against baseline models."],
+        ["Results", "The abstract reports significant improvements in emotion recognition over baseline models, highlighting cGANs for more nuanced emotional understanding in human-computer interaction."]
       ],
-      stack: ["Python", "Django", "PostgreSQL", "SQL", "PL/SQL", "REST APIs"],
-      links: [{label: "Certificate", url: "assets/certs/AnushkaSrivastava_BluestockIntenship.pdf"}]
+      stack: ["Python", "Deep Learning", "cGAN", "Multimodal AI"],
+      links: [["Paper (arXiv)", "https://arxiv.org/abs/2508.04481"], ["PDF", "https://arxiv.org/pdf/2508.04481v1"]]
     },
-
-    "research": {
-      kind: "Research paper",
-      title: "Research paper",
-      duration: "Aug 2025",
-      durationTodo: true,
-      description: "Advanced research project on generative AI and large language models with a speech-related focus. The final topic and title are still being chosen.",
-      draft: "Draft. Add the title, status (draft, submitted or published), abstract and method steps once the topic is final.",
-      metrics: [
-        { value: "28,709 FER-2013", label: "Dataset size" },
-        { value: "5.07", label: "Generator Score" },
-        { value: "0.18", label: "Discriminator Score" }
-    ],
+    {
+      kind: "Project", title: "MCP DevMate AI", duration: "Oct 2026 - Nov 2026",
+      description: "DevMate AI helps developers understand unfamiliar codebases. Connect a GitHub repository, and DevMate analyses its structure with Python’s AST, indexes the code in a vector database, and answers natural-language questions using hybrid search and Gemini. Every answer comes with the supporting file and code evidence. It ships as a Dockerised app with an MCP server and automated CI.",
+      metrics: [["7", "MCP Tools"], ["<0.2s", "Retrieval Time"], ["32", "Code chunks indexed in ChromaDB"]],
       steps: [
-        { title: "Problem", text: "Add the question the paper asks and why it matters.", todo: true },
-        { title: "Related work", text: "Add the papers and methods this builds on.", todo: true },
-        { title: "Method", text: "Add the approach and the architecture.", todo: true },
-        { title: "Experiments", text: "Add datasets, baselines and setup.", todo: true },
-        { title: "Results", text: "Add the main numbers and what they show.", todo: true }
+        ["GitHub Client", "Handles authentication, pagination, rate limits and retries (429/5xx, exponential backoff) for all GitHub communication.", "Built"],
+        ["GitHub Tools", "Modular tools for repository discovery, repository details, issue retrieval, open-issue counting and multi-repository issue aggregation.", "Built"],
+        ["Repository Tools", "Lists repositories, fetches details and issues, and analyses repository structure and dependencies. These are the operations exposed to the AI layer.", "Built"],
+        ["Code Intelligence Engine", "Python AST analysis, module graph, entry-point detection, and cross-file symbol and reference resolution. This is the part that understands how the code fits together.", "Built"],
+        ["RAG Pipeline: Chunking, Embeddings and Retrieval", "Splits code into chunks, embeds them with Sentence Transformers, stores them in ChromaDB, and retrieves with hybrid lexical + semantic search fused by Reciprocal Rank Fusion.", "Built"],
+        ["Q&A Engine: Evidence and Gemini generation", "Builds the context, evidence and conversation history, prompts Gemini, and returns an answer with supporting file and line references.", "Built"],
+        ["Access Layer", "A FastAPI backend (connect, analyze, index, ask) and an MCP server with 7 tools, so the same intelligence is reachable from the dashboard or any MCP client.", "Built"],
+        ["Web Dashboard", "HTML, CSS and JavaScript dashboard (Overview, Repository, Ask DevMate), served by Nginx, which also reverse-proxies api to the backend.", "Built"],
+        ["DevOps Layer", "Docker images for both services, Compose orchestration with persistent ChromaDB storage, and a GitHub Actions pipeline that runs Pytest and then builds the images.", "Built"]
       ],
-      stack: ["Python", "LLMs", "Speech models"],
-      links: [{label: "Paper Link", url: "https://arxiv.org/abs/2508.04481"}]
+      stack: ["Python", "MCP Python SDK", "FastAPI", "Pydantic", "GitHub REST API", "Pytest", "ChromaDB", "Sentence-Transformers", "Docker", "GitHub Actions"],
+      links: [["GitHub", "https://github.com/anushkaSri-04/DevMate-AI"]]
     },
-
-    "mcp-devmate": {
-      kind: "Project",
-      title: "MCP DevMate AI",
-      duration: "Oct 2026 - present",
-      status: "In progress",
-      description: "A repository-aware AI coding assistant. It exposes code analysis and GitHub workflows through a local Model Context Protocol (MCP) server, so an LLM can work with real repositories, issues and source code through structured tools.",
-      metrics: [],
-      steps: [
-        { title: "GitHub client", status: "Built", text: "A reusable GitHub REST API client.",
-          points: ["Authenticated requests and configurable timeouts.", "API versioning and HTTP error handling.", "Secrets read from the environment."] },
-        { title: "GitHub tools", status: "Built", text: "Modular tools for repository discovery, repository details, issue retrieval, open-issue counting and multi-repository issue aggregation." },
-        { title: "Reliability", status: "Built", text: "Calls stay safe and bounded.",
-          points: ["Pagination, input validation and pull-request filtering.", "Rate-limit awareness with retries and exponential backoff.", "Retry-After and X-RateLimit-Reset support."] },
-        { title: "Automated tests", status: "Built", text: "Pytest with HTTP mocking covers input errors, API behavior, retry logic and issue counting." },
-        { title: "MCP server", status: "Planned", text: "Expose list_repositories, count_open_issues, list_issues, search_code, explain_code, investigate_bug and suggest_tests through the MCP Python SDK. Read-only tools come first. Write actions arrive after the safeguards are tested." },
-        { title: "Code retrieval and RAG", status: "Planned", text: "Parse Python with the AST module, embed code with Sentence-Transformers and index it in FAISS or Chroma to answer repository-specific questions." },
-        { title: "Benchmark", status: "Planned", text: "A set of 50 to 100 questions that measures tool-selection accuracy, execution success, task success, answer correctness and latency." }
-      ],
-      stack: ["Python", "MCP Python SDK", "FastAPI", "Pydantic", "GitHub REST API", "Pytest", "FAISS / Chroma", "Sentence-Transformers", "Docker", "GitHub Actions"],
-      links: [{label: "GitHub", url: "https://github.com/anushkaSri-04/DevMate-AI"}]
-    },
-
-    "jobhunt": {
-      kind: "Project",
-      title: "JobHunt: Personal Job Search & Skill-Matching System",
-      duration: "Oct 2026 - Nov 2026",
-      durationTodo: true,
+    {
+      kind: "Project", title: "JobHunt: Personal Job Search & Skill-Matching System", duration: "Oct 2026 - Nov 2026",
       description: "A personal job search automation and skill-matching system designed to simplify the job application process. JobHunt organizes job listings, evaluates opportunities against a candidate's technical skills and identifies skill gaps using rule-based NLP, keyword extraction and regex-based matching. It provides structured job information to support more informed and targeted applications.",
-
-      metrics: [],
+      metrics: [["31 boards · 3 ATS", "Company boards monitored"], ["1,209 → 20", "Noise cut"], ["86", "Automated tests"]],
       steps: [
-        {
-          title: "Job Discovery",
-          status: "Built / In progress",
-          text: "A structured workflow for collecting and organizing job opportunities from supported job sources."
-        },
-        {
-          title: "Job Classification",
-          status: "Built / In progress",
-          text: "Processes job descriptions and extracts relevant information such as job titles, required skills and preferred qualifications."
-        },
-        {
-          title: "Skill Extraction",
-          status: "Built",
-          text: "Rule-based NLP and regex identify technical skills and keywords from job descriptions using a YAML-based skill configuration."
-        },
-        {
-          title: "Skill Matching",
-          status: "In progress",
-          text: "Compares extracted job requirements against the candidate's skill profile to identify matching skills and missing skills."
-        },
-        {
-          title: "Job Requirement Analysis",
-          status: "Planned",
-          text: "Separates required skills from nice-to-have skills to provide a clearer understanding of job expectations."
-        },
-        {
-          title: "Job Management",
-          status: "Built / In progress",
-          text: "Uses SQLAlchemy and SQLite to store and manage structured job information."
-        },
-        {
-          title: "Backend and Testing",
-          status: "Built / In progress",
-          text: "Python backend with FastAPI, modular application components and Pytest-based testing."
-        }
+        ["Job Discovery", "A structured workflow for collecting and organizing job opportunities from supported job sources.", "Built"],
+        ["Job Classification", "Processes job descriptions and extracts relevant information such as job titles, required skills and preferred qualifications.", "Built"],
+        ["Skill Extraction", "Rule-based NLP and regex identify technical skills and keywords from job descriptions using a YAML-based skill configuration.", "Built"],
+        ["Skill Matching", "Compares extracted job requirements against the candidate's skill profile to identify matching skills and missing skills.", "Built"],
+        ["Job Requirement Analysis", "Separates required skills from nice-to-have skills to provide a clearer understanding of job expectations.", "Built"],
+        ["Job Management", "Uses SQLAlchemy and SQLite to store and manage structured job information.", "Built"],
+        ["Backend and Testing", "Python backend with FastAPI, modular application components and Pytest-based testing.", "Built"]
       ],
-      stack: [
-        "Python",
-        "Rule-Based NLP",
-        "Regex",
-        "YAML",
-        "FastAPI",
-        "SQLAlchemy",
-        "SQLite",
-        "Pytest"
-      ],
-
-      links: [{label: "GitHub", url: "https://github.com/anushkaSri-04/JobHunt"}]
+      stack: ["Python", "Rule-Based NLP", "Regex", "YAML", "FastAPI", "SQLAlchemy", "SQLite", "Pytest"],
+      links: [["GitHub", "https://github.com/anushkaSri-04/JobHunt"]]
     }
-  },
-
+  ],
   certs: [
-    { type: "Certification", title: "Deep Reinforcement Learning using python 2025", org: "Udemy", year: "2025", url: "assets/certs/AnuhskaSrivastava_DeepReinforcementUdemy.pdf", todo: true },
-    { type: "Certification", title: "Python (Basic)", org: "HackerRank", year: "2025", url: "assets/certs/AnushkaSrivastava_python.pdf", todo: true },
-    { type: "Certification", title: "CSS Basics", org: "edX:W3Cx", year: "2025", url: "assets\certs\AnushkaSrivastava_WebDev.pdf", todo: true },
-    { type: "Certification", title: " Introduction to SQL", org: "edX:IBM", year: "2024", url: "assets/certs/AnushkaSrivastava_SQL.pdf", todo: true }
+    { title: "Deep Reinforcement Learning using python 2025", org: "Udemy", year: "2025", url: "assets/certs/AnuhskaSrivastava_DeepReinforcementUdemy.pdf" },
+    { title: "Python (Basic)", org: "HackerRank", year: "2025", url: "assets/certs/AnushkaSrivastava_python.pdf" },
+    { title: "CSS Basics", org: "edX:W3Cx", year: "2025", url: "assets/certs/AnushkaSrivastava_WebDev.pdf" },
+    { title: "Introduction to SQL", org: "edX:IBM", year: "2024", url: "assets/certs/AnushkaSrivastava_SQL.pdf" }
   ]
 };
-/* ======================= end of editable block ============================ */
 
-const TONES = ["tone-sky", "tone-lav", "tone-mint", "tone-peach", "tone-rose"];
-const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const app = document.getElementById("app");
-const $ = (s, r = document) => r.querySelector(s);
-const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const ext = u => /^https?:\/\//.test(u) ? ` target="_blank" rel="noopener noreferrer"` : "";
-const initials = n => n.split(/\s+/).map(w => w[0]).slice(0, 2).join("").toUpperCase();
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ext = u => /^https?:/.test(u) ? ' target="_blank" rel="noopener noreferrer"' : ' target="_blank" rel="noopener"';
+const p = DATA.profile;
+const ini = p.name.split(" ").map(w => w[0]).join("").slice(0, 2);
+const photo = `<img src="${esc(p.photo)}" alt="${esc(p.name)}" onerror="this.remove()">`;
 
-/* ---------- theme ---------- */
-const themeBtn = $("#themeBtn");
-function effectiveTheme() {
-  return document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-}
-function syncThemeBtn() {
-  const dark = effectiveTheme() === "dark";
-  themeBtn.textContent = dark ? "Light" : "Dark";
-  themeBtn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
-}
-try { const saved = localStorage.getItem("theme"); if (saved) document.documentElement.dataset.theme = saved; } catch (e) {}
-themeBtn.addEventListener("click", () => {
-  const next = effectiveTheme() === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = next;
-  try { localStorage.setItem("theme", next); } catch (e) {}
-  syncThemeBtn();
-});
-matchMedia("(prefers-color-scheme: dark)").addEventListener("change", syncThemeBtn);
-syncThemeBtn();
-
-/* ---------- home ---------- */
-function homeView() {
-  const p = DATA.profile;
-  const chips = p.skills.map((s, i) => `<span class="chip ${TONES[i % TONES.length]}">${esc(s)}</span>`).join("");
-  const coverStyle = p.cover ? ` style="--cover-img:url('${esc(p.cover)}')"` : "";
-  const avatar = p.photo ? `<img src="${esc(p.photo)}" alt="${esc(p.name)}">` : esc(initials(p.name));
-  const resumeBtn = p.resume ? `<a class="btn primary" href="${esc(p.resume)}" target="_blank" rel="noopener">Download resume</a>` : "";
-  const stops = DATA.stops.map((s, i) => {
-    const inner = `<span class="date">${esc(s.date)}</span><strong>${esc(s.title)}</strong><span class="sub">${esc(s.sub)}</span>${s.page ? `<span class="go">Open page</span>` : ""}`;
-    return s.page
-      ? `<a class="stop tone-${s.tone}" data-i="${i}" href="#/p/${esc(s.id)}">${inner}</a>`
-      : `<div class="stop tone-${s.tone}" data-i="${i}">${inner}</div>`;
-  }).join("");
-  const certs = DATA.certs.map((c, i) => `
-    <div class="card ${TONES[(i + 3) % TONES.length]}${c.todo ? " todo" : ""}">
-      <span class="kind">${esc(c.type)}</span>
-      <h3>${esc(c.title)}</h3>
-      <span class="small">${esc(c.org)}</span>
-      <span class="small">${esc(c.year)}</span>
-      ${c.url ? `<a href="${esc(c.url)}"${ext(c.url)}>View credential</a>` : ""}
-    </div>`).join("");
-  const links = [
-    p.linkedin && `<a class="btn" href="${esc(p.linkedin)}"${ext(p.linkedin)}>LinkedIn</a>`,
-    p.github && `<a class="btn" href="${esc(p.github)}"${ext(p.github)}>GitHub</a>`,
-    p.resume && `<a class="btn" href="${esc(p.resume)}" target="_blank" rel="noopener">Resume</a>`
-  ].filter(Boolean).join("");
-  const contactBody = (p.email || links)
-    ? `${p.email ? `<p class="mail">${esc(p.email)}</p>` : ""}${links ? `<div class="actions">${links}</div>` : ""}`
-    : `<p class="hint">Add your email and profile links in the DATA block to show them here.</p>`;
-
-  return `
-  <section class="profile" aria-label="Profile">
-    <div class="cover${p.cover ? " has-img" : ""}"${coverStyle}></div>
-    <div class="profile-body">
-      <div class="avatar">${avatar}</div>
-      <h1>${esc(p.name)}</h1>
-      <p class="headline">${esc(p.headline)}</p>
-      <p class="meta">${esc(p.location)}</p>
-      <p class="about">${esc(p.about)}</p>
-      <div class="chips">${chips}</div>
-      <div class="actions">${resumeBtn}<a class="btn" href="#/contact">Contact</a></div>
-    </div>
-  </section>
-
-  <section class="block" id="journey">
-    <div class="block-head"><h2>Career road</h2><span class="hint">Scroll to drive. Tap a stop to open it.</span></div>
-    <div class="road" id="road"><svg aria-hidden="true"></svg>${stops}</div>
-  </section>
-
-  <section class="block" id="certs">
-    <div class="block-head"><h2>Certifications and hackathons</h2></div>
-    <div class="cards">${certs}</div>
-  </section>
-
-  <section class="block" id="contact">
-    <div class="block-head"><h2>Contact</h2></div>
-    <div class="contact"><p>Open to internships and projects in machine learning, data and LLM tools.</p>${contactBody}</div>
-  </section>`;
-}
-
-/* ---------- road ---------- */
-let road = null;
-function initRoad() {
-  const el = $("#road");
-  if (!el) { road = null; return; }
-  road = { el, svg: $("svg", el), cards: [...el.querySelectorAll(".stop")], pts: [], path: null, L: 0, car: null, clip: null, nodes: [] };
-  layoutRoad();
-  updateRoad();
-}
-function layoutRoad() {
-  if (!road) return;
-  const W = road.el.clientWidth, n = DATA.stops.length;
-  const mobile = W < 760, top = 70, gap = mobile ? 170 : 200, rw = mobile ? 24 : 38;
-  const H = top * 2 + (n - 1) * gap;
-  road.el.style.height = H + "px";
-  const pts = DATA.stops.map((s, i) => ({ x: mobile ? (i % 2 ? 30 : 62) : W * (i % 2 ? 0.36 : 0.64), y: top + i * gap }));
-  let d = `M${pts[0].x} ${pts[0].y}`;
-  for (let i = 1; i < n; i++) {
-    const a = pts[i - 1], b = pts[i], ym = (a.y + b.y) / 2;
-    d += ` C${a.x} ${ym} ${b.x} ${ym} ${b.x} ${b.y}`;
-  }
-  const nodes = pts.map((p, i) => `<circle class="node tone-${DATA.stops[i].tone}" cx="${p.x}" cy="${p.y}" r="${mobile ? 12 : 15}"/>`).join("");
-  road.svg.setAttribute("width", W);
-  road.svg.setAttribute("height", H);
-  road.svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
-  road.svg.innerHTML = `
-    <defs><clipPath id="roadClip"><rect id="clipRect" x="0" y="0" width="${W}" height="1"/></clipPath></defs>
-    <g clip-path="url(#roadClip)">
-      <path id="roadPath" d="${d}" fill="none" stroke="var(--road)" stroke-width="${rw}" stroke-linecap="round"/>
-      <path d="${d}" fill="none" stroke="var(--lane)" stroke-width="3" stroke-dasharray="10 12"/>
-    </g>
-    ${nodes}
-    <g id="car">
-      <rect x="-16" y="-9" width="32" height="18" rx="7" fill="var(--accent)"/>
-      <rect x="2" y="-6" width="9" height="12" rx="3" fill="var(--surface)"/>
-      <circle cx="-9" cy="-10" r="3.5" fill="var(--ink)"/><circle cx="-9" cy="10" r="3.5" fill="var(--ink)"/>
-      <circle cx="8" cy="-10" r="3.5" fill="var(--ink)"/><circle cx="8" cy="10" r="3.5" fill="var(--ink)"/>
-    </g>`;
-  road.pts = pts;
-  road.path = $("#roadPath", road.svg);
-  road.L = road.path.getTotalLength();
-  road.car = $("#car", road.svg);
-  road.clip = $("#clipRect", road.svg);
-  road.nodes = [...road.svg.querySelectorAll(".node")];
-  road.cards.forEach((c, i) => {
-    const p = pts[i];
-    c.style.top = p.y + "px";
-    if (mobile) {
-      c.style.left = "92px"; c.style.width = (W - 92 - 4) + "px";
-    } else if (i % 2 === 0) {
-      const left = p.x + rw / 2 + 28, w = Math.min(360, W - left - 4);
-      c.style.left = left + "px"; c.style.width = w + "px";
-    } else {
-      const edge = p.x - rw / 2 - 28, w = Math.min(360, edge - 4);
-      c.style.left = (edge - w) + "px"; c.style.width = w + "px";
-    }
-  });
-}
-function updateRoad() {
-  if (!road || !road.path) return;
-  const pts = road.pts, last = pts[pts.length - 1].y;
-  let y;
-  if (reduceMotion) y = last;
-  else {
-    const r = road.el.getBoundingClientRect();
-    y = Math.max(pts[0].y, Math.min(last, innerHeight * 0.55 - r.top));
-  }
-  let lo = 0, hi = road.L;
-  for (let k = 0; k < 22; k++) {
-    const mid = (lo + hi) / 2;
-    if (road.path.getPointAtLength(mid).y < y) lo = mid; else hi = mid;
-  }
-  const pt = road.path.getPointAtLength(hi);
-  const a = road.path.getPointAtLength(Math.max(0, hi - 3)), b = road.path.getPointAtLength(Math.min(road.L, hi + 3));
-  const ang = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
-  road.car.setAttribute("transform", `translate(${pt.x} ${pt.y}) rotate(${ang})`);
-  road.car.style.display = reduceMotion ? "none" : "";
-  road.clip.setAttribute("height", y + 20);
-  pts.forEach((p, i) => {
-    const on = p.y <= y + 1;
-    road.nodes[i].classList.toggle("reached", on);
-    road.cards[i].classList.toggle("reached", on);
-  });
-}
-let ticking = false;
-addEventListener("scroll", () => {
-  if (ticking) return;
-  ticking = true;
-  requestAnimationFrame(() => { ticking = false; updateRoad(); });
-}, { passive: true });
-addEventListener("resize", () => { layoutRoad(); updateRoad(); });
-
-/* ---------- detail page ---------- */
-function pageView(id) {
-  const pg = DATA.pages[id];
-  const stop = DATA.stops.find(s => s.id === id);
-  const order = DATA.stops.filter(s => s.page);
-  const idx = order.findIndex(s => s.id === id);
-  const prev = order[idx - 1], next = order[idx + 1];
-  const metrics = pg.metrics && pg.metrics.length
-    ? `<div class="metrics">${pg.metrics.map(m => `<div class="metric"><b>${esc(m.value)}</b><span>${esc(m.label)}</span></div>`).join("")}</div>` : "";
-  const steps = pg.steps.map((s, i) => `
-    <li><button class="step${i === 0 ? " active" : ""}" type="button" data-i="${i}" aria-pressed="${i === 0}">
-      <span class="n">${i + 1}</span><span class="name">${esc(s.title)}</span>
-      ${s.status ? `<span class="badge ${s.status === "Built" ? "built" : ""}">${esc(s.status)}</span>` : ""}
-    </button></li>`).join("");
-  const links = (pg.links || []).filter(l => l.url).map(l => `<a class="btn" href="${esc(l.url)}"${ext(l.url)}>${esc(l.label)}</a>`).join("");
-  const stack = pg.stack.map(t => `<span class="chip">${esc(t)}</span>`).join("");
-  return `
-  <article class="tone-${stop.tone}">
-    <a class="back" href="#/journey">&larr; Back to the road</a>
-    <header class="page-head">
-      <div class="row"><span class="pill">${esc(pg.kind)}</span><span class="pill${pg.durationTodo ? " todo" : ""}">${esc(pg.duration)}</span>${pg.status ? `<span class="pill">${esc(pg.status)}</span>` : ""}</div>
-      <h1>${esc(pg.title)}</h1>
-      <p class="lead">${esc(pg.description)}</p>
-      ${pg.draft ? `<p class="draft">${esc(pg.draft)}</p>` : ""}
-      ${links ? `<div class="links">${links}</div>` : ""}
-    </header>
-    ${metrics}
-    <div class="grid">
-      <div>
-        <h2>Structure of the project</h2>
-        <p class="hint" style="margin-top:6px">Hover or tap a step to read how it works.</p>
-        <ol class="flow" id="flow">${steps}</ol>
-      </div>
-      <div class="side">
-        <div class="detail" id="detail" aria-live="polite"></div>
-        <div class="stack"><h3>Tech stack</h3><div class="chips">${stack}</div></div>
-      </div>
-    </div>
-    <nav class="pn" aria-label="More pages">
-      ${prev ? `<a href="#/p/${esc(prev.id)}"><small>Previous</small><strong>${esc(prev.title)}</strong></a>` : `<span></span>`}
-      ${next ? `<a class="next" href="#/p/${esc(next.id)}"><small>Next</small><strong>${esc(next.title)}</strong></a>` : `<span></span>`}
-    </nav>
+const projectCard = x => `
+  <article class="card" data-kind="${esc(x.kind)}">
+    <span class="kind">${esc(x.kind)}</span>
+    <h3>${esc(x.title)}</h3>
+    <span class="date">${esc(x.duration)}</span>
+    <p>${esc(x.description)}</p>
+    ${x.metrics ? `<div class="met">${x.metrics.map(m => `<div><b>${esc(m[0])}</b>${esc(m[1])}</div>`).join("")}</div>` : ""}
+    <div class="chips">${x.stack.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>
+    <details><summary>Structure of the project</summary>
+      <ol>${x.steps.map(s => `<li><b>${esc(s[0])}</b>${s[2] ? `<span class="badge">${esc(s[2])}</span>` : ""}<br>${esc(s[1])}</li>`).join("")}</ol>
+    </details>
+    ${x.links.length ? `<div class="row">${x.links.map(l => `<a class="btn s" href="${esc(l[1])}"${ext(l[1])}>${esc(l[0])}</a>`).join("")}</div>` : ""}
   </article>`;
-}
-function initPage(id) {
-  const pg = DATA.pages[id];
-  const detail = $("#detail"), buttons = [...document.querySelectorAll(".step")];
-  function setStep(i) {
-    const s = pg.steps[i];
-    buttons.forEach((b, k) => { b.classList.toggle("active", k === i); b.setAttribute("aria-pressed", k === i); });
-    detail.innerHTML = `<span class="count">Step ${i + 1} of ${pg.steps.length}${s.status ? " &middot; " + esc(s.status) : ""}</span>
-      <h3>${esc(s.title)}</h3><p>${esc(s.text)}</p>
-      ${s.points ? `<ul>${s.points.map(p => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}`;
-  }
-  const canHover = matchMedia("(hover: hover)").matches;
-  buttons.forEach((b, i) => {
-    b.addEventListener("click", () => setStep(i));
-    b.addEventListener("focus", () => setStep(i));
-    if (canHover) b.addEventListener("mouseenter", () => setStep(i));
-  });
-  setStep(0);
+
+document.getElementById("app").innerHTML = `
+<div class="wrap">
+  <div class="hero" id="home">
+    <div>
+      <p class="hello">HELLO!</p>
+      <h1>I'm <em>${esc(p.name)}</em></h1>
+      <p class="role"><span id="type">${esc(p.headline)}</span><span class="cur"></span></p>
+      <p class="sub">${esc(p.about)}</p>
+      <div class="row">
+        <a class="btn p" href="#contact">Let's talk &rarr;</a>
+        <a class="btn" href="${esc(p.resume)}"${ext(p.resume)}>Download CV</a>
+      </div>
+      <div class="row social">
+        <a href="${esc(p.linkedin)}"${ext(p.linkedin)}>LinkedIn</a>
+        <a href="${esc(p.github)}"${ext(p.github)}>GitHub</a>
+        <a href="mailto:${esc(p.email)}">Email</a>
+      </div>
+    </div>
+    <div class="pcol"><div class="photo"><div class="flip" id="flip" tabindex="0" role="button" aria-label="Flip photo"><div class="face front"><div class="ring">${ini}${photo}</div></div><div class="face back"><div class="ring"><img id="animImg" alt="Animated portrait of ${esc(p.name)}"></div></div></div><span class="tap">Hover or tap to flip</span></div><i class="stn" id="st-home"></i></div>
+  </div>
+</div>
+
+<section id="about"><div class="wrap about">
+  <div class="left">
+    <div class="blob"><img id="aboutImg" src="${esc(p.photo)}" alt="${esc(p.name)}" onerror="this.remove()"></div>
+    <i class="stn" id="st-about"></i>
+  </div>
+  <div class="bio">
+    <p class="eyebrow">About me</p>
+    <h2 class="title">Turning raw data into <em>working systems</em></h2>
+    <p class="lead">I'm an <em>AI &amp; Data Science</em> student who likes working close to the data &ndash; from messy features to models that actually ship.</p>
+    <p class="sub">I'm a B.Tech student at Ramrao Adik Institute of Technology, D. Y. Patil University, in ${esc(p.location)}. I build machine learning systems and LLM tools, and I enjoy the full path: framing the problem, engineering features, comparing models, and wrapping the result in something people can use.</p>
+    <p class="sub">That has meant a 30-hour hackathon where we predicted loan approval for people with no credit score, a stacked credit-scoring ensemble trained on 1.35M loans, and a research paper on emotion detection with conditional GANs, published on arXiv.</p>
+    <div class="facts">
+      <div class="fact"><i>LOC</i><div><small>Based in</small><span>Navi Mumbai, Maharashtra</span></div></div>
+      <div class="fact"><i>EDU</i><div><small>Studying</small><span>B.Tech, AI &amp; Data Science</span></div></div>
+      <div class="fact"><i>FOC</i><div><small>Focus</small><span>ML systems &amp; LLM tools</span></div></div>
+      <div class="fact"><i>ETA</i><div><small>Graduation</small><span>June 2027</span></div></div>
+    </div>
+    <ul class="hl">
+      <li><b>Hackathon semi-finalist</b> &ndash; iDEA Hackathon by Union Bank, March 2025</li>
+      <li><b>Published researcher</b> &ndash; cGAN emotion detection paper on arXiv</li>
+    </ul>
+    <div class="stats">
+      <div class="stat"><b data-n="${DATA.projects.filter(x => x.kind === "Project").length}">0</b><span>Projects</span></div>
+      <div class="stat"><b data-n="1">0</b><span>Research paper</span></div>
+      <div class="stat"><b data-n="${DATA.certs.length}">0</b><span>Certifications</span></div>
+    </div>
+    <div class="row"><a class="btn p" href="#contact">Hire me &rarr;</a><a class="btn" href="${esc(p.resume)}"${ext(p.resume)}>Download CV</a></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap"><i class="stn side" id="st-skills"></i>
+  <p class="eyebrow">My skills</p>
+  <h2 class="title">Technical Skills &amp; <em>Expertise</em></h2>
+  <p class="sub">Tools and areas I work with across machine learning, data and LLM projects.</p>
+  <div class="skills">${p.skills.map(s => `<div class="skill"><i>${esc(s.slice(0, 2))}</i>${esc(s)}</div>`).join("")}</div>
+</div></section>
+
+<section id="projects"><div class="wrap"><i class="stn side" id="st-projects"></i>
+  <p class="eyebrow">Projects</p>
+  <h2 class="title">What I've <em>built</em></h2>
+  <p class="sub">Hackathon, research and personal projects. Open any card for the full structure.</p>
+  <div class="filters" id="filters">${["All",...new Set(DATA.projects.map(x => x.kind))].map((k, i) => `<button class="fbtn${i ? "" : " on"}" type="button" data-k="${esc(k)}">${esc(k)}</button>`).join("")}</div>
+  <div class="cards" id="pcards">${DATA.projects.map(projectCard).join("")}</div>
+</div></section>
+
+<section id="journey"><div class="wrap"><i class="stn side" id="st-journey"></i>
+  <p class="eyebrow">Career road</p>
+  <h2 class="title">My <em>journey</em></h2>
+  <div class="tl">${DATA.stops.map(s => `<div class="ev"><span class="date">${esc(s.date)}</span><strong>${esc(s.title)}</strong><p>${esc(s.sub)}</p></div>`).join("")}</div>
+</div></section>
+
+<section id="certs"><div class="wrap"><i class="stn side" id="st-certs"></i>
+  <p class="eyebrow">Certifications</p>
+  <h2 class="title">Certifications and <em>hackathons</em></h2>
+  <div class="cards">${DATA.certs.map(c => `
+    <div class="card"><span class="kind">Certification</span><h3>${esc(c.title)}</h3>
+    <span class="date">${esc(c.org)} · ${esc(c.year)}</span>
+    <div class="row"><a class="btn s" href="${esc(c.url)}"${ext(c.url)}>View credential</a></div></div>`).join("")}</div>
+</div></section>
+
+<section id="contact"><div class="wrap"><i class="stn side" id="st-contact"></i>
+  <p class="eyebrow">Contact</p>
+  <h2 class="title">Let's <em>work together</em></h2>
+  <div class="contact">
+    <p class="sub">Open to internships and projects in machine learning, data and LLM tools.</p>
+    <p class="mail">${esc(p.email)}</p>
+    <div class="row">
+      <a class="btn p" href="mailto:${esc(p.email)}">Send an email</a>
+      <a class="btn" href="${esc(p.linkedin)}"${ext(p.linkedin)}>LinkedIn</a>
+      <a class="btn" href="${esc(p.github)}"${ext(p.github)}>GitHub</a>
+      <a class="btn" href="${esc(p.resume)}"${ext(p.resume)}>Resume</a>
+    </div>
+  </div>
+</div></section>`;
+
+document.getElementById("foot").textContent = `© ${new Date().getFullYear()} ${p.name}`;
+
+const btn = document.getElementById("theme");
+const root = document.documentElement;
+function sync() { btn.textContent = root.dataset.theme === "light" ? "Dark" : "Light"; }
+try { const t = localStorage.getItem("theme"); if (t) root.dataset.theme = t; } catch (e) {}
+btn.onclick = () => {
+  root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+  try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+  sync();
+};
+sync();
+
+/* ---------- interactions ---------- */
+const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// second (animated) photo: flip in hero + shown in About. Falls back silently if the file is missing.
+const flip = $("#flip");
+const probe = new Image();
+probe.onload = () => {
+  $("#animImg").src = p.animated;
+  flip.classList.add("has-back");
+  const a = $("#aboutImg"); if (a) a.src = p.animated;
+};
+probe.src = p.animated;
+flip.addEventListener("click", () => flip.classList.contains("has-back") && flip.classList.toggle("on"));
+flip.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip.click(); } });
+
+// typing effect
+const words = [p.headline, "Machine learning builder", "LLM tools explorer", "Data storyteller"];
+const typeEl = $("#type");
+if (!calm) {
+  let w = 0, c = p.headline.length, del = true;
+  const tick = function () {
+    const cur = words[w];
+    c += del ? -1 : 1;
+    typeEl.textContent = cur.slice(0, c);
+    let d = del ? 40 : 85;
+    if (!del && c === cur.length) { del = true; d = 1800; }
+    else if (del && c === 0) { del = false; w = (w + 1) % words.length; d = 300; }
+    setTimeout(tick, d);
+  };
+  setTimeout(tick, 2200);
 }
 
-/* ---------- routing ---------- */
-let view = "";
-function route() {
-  const h = location.hash.replace(/^#\/?/, "");
-  const m = h.match(/^p\/(.+)$/);
-  if (m && DATA.pages[m[1]]) {
-    view = "page"; road = null;
-    app.innerHTML = pageView(m[1]);
-    initPage(m[1]);
-    document.title = DATA.pages[m[1]].title + " | " + DATA.profile.name;
-    scrollTo(0, 0);
-    return;
-  }
-  document.title = DATA.profile.name + " | Portfolio";
-  if (view !== "home") {
-    view = "home";
-    app.innerHTML = homeView();
-    initRoad();
-  }
-  const target = ["journey", "certs", "contact"].includes(h) ? document.getElementById(h) : null;
-  if (target) target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
-  else scrollTo(0, 0);
+// hero spotlight follows the pointer
+const hero = $(".hero");
+if (!calm) hero.addEventListener("pointermove", e => {
+  const r = hero.getBoundingClientRect();
+  hero.style.setProperty("--mx", (e.clientX - r.left) + "px");
+  hero.style.setProperty("--my", (e.clientY - r.top) + "px");
+});
+
+// scroll progress, back-to-top, active nav
+const prog = $("#prog"), topBtn = $("#top");
+addEventListener("scroll", () => {
+  const h = document.documentElement;
+  prog.style.width = (scrollY / (h.scrollHeight - innerHeight) * 100) + "%";
+  topBtn.classList.toggle("show", scrollY > 600);
+}, { passive: true });
+topBtn.onclick = () => scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" });
+const links = $$("nav a");
+const secObs = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+}), { rootMargin: "-45% 0px -50% 0px" });
+$$("section[id]").forEach(x => secObs.observe(x));
+
+// reveal on scroll + animated counters
+function count(el) {
+  const n = +el.dataset.n; if (calm) { el.textContent = n; return; }
+  let i = 0; const t = setInterval(() => { el.textContent = ++i; if (i >= n) clearInterval(t); }, 260);
 }
-addEventListener("hashchange", route);
-$("#foot").innerHTML = `&copy; ${new Date().getFullYear()} ${esc(DATA.profile.name)}`;
-route();
+const rvObs = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const el = e.target; rvObs.unobserve(el);
+  el.classList.add("in");
+  $$("[data-n]", el).forEach(count); if (el.dataset.n) count(el);
+  setTimeout(() => el.classList.remove("rv", "in"), 900);
+}), { threshold: .12 });
+$$(".card,.ev,.skill,.fact,.stat,.now,.contact,.hl li").forEach((el, i) => {
+  el.classList.add("rv"); el.style.transitionDelay = (i % 4) * 80 + "ms"; rvObs.observe(el);
+});
+
+// project filter
+$("#filters").addEventListener("click", e => {
+  const b = e.target.closest(".fbtn"); if (!b) return;
+  $$(".fbtn").forEach(x => x.classList.toggle("on", x === b));
+  $$("#pcards .card").forEach(c => c.classList.toggle("hide", b.dataset.k !== "All" && c.dataset.kind !== b.dataset.k));
+});
+
+// 3D tilt on project cards (pointer devices only)
+if (!calm && matchMedia("(hover:hover)").matches) {
+  $$("#pcards .card").forEach(c => {
+    c.addEventListener("pointermove", e => {
+      if (c.querySelector("details[open]")) return;
+      const r = c.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      c.style.transition = "transform .08s";
+      c.style.transform = `perspective(800px) rotateX(${-y * 5}deg) rotateY(${x * 6}deg) translateY(-4px)`;
+    });
+    c.addEventListener("pointerleave", () => { c.style.transition = "transform .4s"; c.style.transform = ""; });
+  });
+}
+
+/* ---------- character: travels section to section, changes pose ---------- */
+const chr = $("#chr"), fig = $("#fig"), bub = $("#bub"), im = $("#cimg");
+const ACT = { home: "wave", about: "read", skills: "gear", projects: "code", journey: "walk", certs: "cert", contact: "mail" };
+const says = { home: "Hi, I'm Anushka!", about: "Reading up on me", skills: "Tuning my toolkit", projects: "Heads down, coding", journey: "Walking my path", certs: "Certified!", contact: "Say hello!" };
+// base = standing/walking image used while travelling; the rest are the activity poses
+const IMG = { base: "assets/character.png", wave: "assets/char-wave.png", read: "assets/char-read.png", gear: "assets/char-gear.png", code: "assets/char-code.png", walk: "assets/char-walk.png", cert: "assets/char-cert.png", mail: "assets/char-mail.png" };
+const ok = {}; let cur = "";
+function show(k) {
+  if (!ok[k]) k = "base";
+  if (!ok[k] || cur === k) return;
+  cur = k; im.src = IMG[k];
+  im.classList.remove("pop"); void im.offsetWidth; im.classList.add("pop");
+}
+Object.entries(IMG).forEach(([k, u]) => {
+  const i = new Image();
+  i.onload = () => { ok[k] = true; if (!cur) show("base"); else if (k === act) show(k); };
+  i.src = u;
+});
+
+let active = "home", cx = null, cy = 0, face = -1, calmN = 0, act = "", bubT, poseT;
+function setAct(n) {
+  if (act === n) return; act = n;
+  chr.className = chr.className.replace(/\bact-\S+/g, "").trim();
+  if (n) chr.classList.add("act-" + n);
+  show(n || "base");
+}
+function say(t, ms = 2400) {
+  bub.textContent = t; bub.classList.add("on");
+  clearTimeout(bubT); bubT = setTimeout(() => bub.classList.remove("on"), ms);
+}
+const secEl = id => id === "home" ? $(".hero") : $("#" + id);
+function frame() {
+  const W = chr.offsetWidth, H = chr.offsetHeight, sec = secEl(active), st = $("#st-" + active);
+  const r = st.getBoundingClientRect(), sr = sec.getBoundingClientRect();
+  let tx, ty;
+  if (active === "home" || active === "about") { tx = r.left + r.width / 2 - W / 2; ty = r.bottom - H; }
+  else {
+    const wr = $(".wrap", sec).getBoundingClientRect(), gap = innerWidth - wr.right;
+    tx = gap > W + 16 ? wr.right + (gap - W) / 2 : innerWidth - W - 6;
+    ty = r.top;
+  }
+  ty = Math.min(Math.max(ty, innerHeight * .22), innerHeight - H - 12);
+  ty = Math.min(Math.max(ty, sr.top + 8), sr.bottom - H - 8);
+  if (cx === null || calm) { cx = tx; cy = ty; }
+  const dx = (tx - cx) * .09, dy = (ty - cy) * .09, v = Math.hypot(dx, dy);
+  cx += dx; cy += dy;
+  if (v > 1.1) { calmN = 0; chr.classList.add("mv"); setAct(""); if (Math.abs(dx) > .8) face = dx > 0 ? 1 : -1; }
+  else if (++calmN > 6) {
+    chr.classList.remove("mv"); setAct(ACT[active]);
+    face = cx + W / 2 > innerWidth / 2 ? -1 : 1;
+  }
+  chr.style.transform = `translate(${cx}px,${cy}px)`;
+  fig.style.transform = `scaleX(${face})`;
+  chr.classList.toggle("L", cx + W / 2 < innerWidth / 2);
+  requestAnimationFrame(frame);
+}
+const chrObs = new IntersectionObserver(es => es.forEach(e => {
+  const id = e.target.classList.contains("hero") ? "home" : e.target.id;
+  if (e.isIntersecting && id !== active) { active = id; say(says[id]); }
+}), { rootMargin: "-45% 0px -50% 0px" });
+chrObs.observe($(".hero")); $$("section[id]").forEach(x => chrObs.observe(x));
+setTimeout(() => say(says.home, 3000), 700);
+frame();
+
+const lines = ["Hello! Keep scrolling.", "Ask me about ML.", "Open a project card!", "Let's build something."];
+let li = 0;
+chr.addEventListener("click", () => {
+  say(lines[li++ % lines.length], 2200);
+  if (calm) return;
+  chr.classList.remove("jump"); void chr.offsetWidth; chr.classList.add("jump");
+  setTimeout(() => chr.classList.remove("jump"), 520);
+  if (ok.wave) { show("wave"); clearTimeout(poseT); poseT = setTimeout(() => show(act || "base"), 1600); }
+});
+/* ---------- more interactivity ---------- */
+const hoverCap = matchMedia("(hover:hover)").matches;
+const toastEl = $("#toast"); let toastT;
+function toast(t) { toastEl.textContent = t; toastEl.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => toastEl.classList.remove("on"), 2200); }
+
+
+// cursor ring + magnetic buttons
+if (hoverCap && !calm) {
+  const c = document.createElement("div"); c.id = "cur"; document.body.appendChild(c);
+  let x = 0, y = 0, tx = 0, ty = 0;
+  addEventListener("pointermove", e => { tx = e.clientX; ty = e.clientY; c.style.opacity = 1; });
+  (function f() { x += (tx - x) * .18; y += (ty - y) * .18; c.style.transform = `translate(${x - 16}px,${y - 16}px)`; requestAnimationFrame(f); })();
+  document.addEventListener("pointerover", e => c.classList.toggle("big", !!e.target.closest("a,button,.card,.skill,.chip,.stat,.fact,.ev,#chr,.mail")));
+  $$(".btn,.fbtn,.tbtn,.ibtn").forEach(b => {
+    b.addEventListener("pointermove", e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .25}px,${(e.clientY - r.top - r.height / 2) * .35}px)`; });
+    b.addEventListener("pointerleave", () => b.style.transform = "");
+  });
+}
+
+
+// click a tech chip (or a skill) to filter projects by it
+const tfil = document.createElement("div"); tfil.className = "filters"; tfil.id = "tfil"; tfil.hidden = true;
+$("#filters").after(tfil);
+function clearTech() { $$(".thide").forEach(c => c.classList.remove("thide")); tfil.hidden = true; }
+function filterTech(t, go) {
+  const key = t.toLowerCase().replace(/s$/, ""); let n = 0;
+  $$("#pcards .card").forEach((c, i) => {
+    const pr = DATA.projects[i], hit = pr.stack.some(x => x.toLowerCase().includes(key)) || pr.description.toLowerCase().includes(key);
+    c.classList.remove("hide"); c.classList.toggle("thide", !hit); if (hit) n++;
+  });
+  if (!n) { clearTech(); toast(`No project tagged "${t}" yet`); return; }
+  $$("#filters .fbtn").forEach((x, i) => x.classList.toggle("on", i === 0));
+  tfil.hidden = false; tfil.innerHTML = `<span class="date" style="align-self:center">Projects using</span><button class="fbtn on" type="button">${esc(t)} &times;</button>`;
+  if (go) $("#projects").scrollIntoView({ behavior: calm ? "auto" : "smooth" });
+}
+$("#pcards").addEventListener("click", e => { const c = e.target.closest(".chip"); if (c) filterTech(c.textContent); });
+$$(".skill").forEach(k => { k.style.cursor = "pointer"; k.addEventListener("click", () => filterTech(k.textContent.trim().replace(/^\S{1,2}/, ""), true)); });
+tfil.addEventListener("click", clearTech);
+$("#filters").addEventListener("click", clearTech);
+
+// copy email
+function copyMail() { (navigator.clipboard ? navigator.clipboard.writeText(p.email) : Promise.reject()).then(() => toast("Email copied"), () => toast(p.email)); }
+$(".mail").title = "Click to copy"; $(".mail").addEventListener("click", copyMail);
+
+// command menu (Ctrl/Cmd + K, or "/")
+const cmd = $("#cmd"), cin = $("#cin"), clist = $("#clist");
+const go = id => () => $("#" + id).scrollIntoView({ behavior: calm ? "auto" : "smooth" });
+const ITEMS = [
+  ...[["home", "Home"], ["about", "About me"], ["skills", "Skills"], ["projects", "Projects"], ["journey", "Journey"], ["certs", "Certificates"], ["contact", "Contact"]].map(([id, n]) => ({ t: "Go to " + n, f: go(id) })),
+  { t: "Toggle light / dark", f: () => btn.click() },
+  { t: "Copy email", f: copyMail },
+  { t: "Open GitHub", f: () => open(p.github, "_blank") },
+  { t: "Open LinkedIn", f: () => open(p.linkedin, "_blank") },
+  { t: "Download CV", f: () => open(p.resume, "_blank") }
+];
+let shown = [], sel = 0;
+function draw() {
+  const q = cin.value.toLowerCase(); shown = ITEMS.filter(i => i.t.toLowerCase().includes(q)); sel = Math.min(sel, Math.max(shown.length - 1, 0));
+  clist.innerHTML = shown.map((i, k) => `<li class="${k === sel ? "sel" : ""}" data-k="${k}">${esc(i.t)}</li>`).join("") || `<li>No match</li>`;
+}
+function openCmd() { if (document.body.classList.contains("intro-on")) return; cmd.classList.add("on"); cin.value = ""; sel = 0; draw(); cin.focus(); }
+function closeCmd() { cmd.classList.remove("on"); }
+function run(k) { const it = shown[k]; if (!it) return; closeCmd(); it.f(); }
+$("#kbtn").addEventListener("click", openCmd);
+cin.addEventListener("input", () => { sel = 0; draw(); });
+clist.addEventListener("click", e => { const li = e.target.closest("li[data-k]"); if (li) run(+li.dataset.k); });
+cmd.addEventListener("click", e => { if (e.target === cmd) closeCmd(); });
+addEventListener("keydown", e => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); cmd.classList.contains("on") ? closeCmd() : openCmd(); return; }
+  if (!cmd.classList.contains("on")) { if (e.key === "/" && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); openCmd(); } return; }
+  if (e.key === "Escape") closeCmd();
+  else if (e.key === "ArrowDown") { e.preventDefault(); sel = (sel + 1) % Math.max(shown.length, 1); draw(); }
+  else if (e.key === "ArrowUp") { e.preventDefault(); sel = (sel - 1 + shown.length) % Math.max(shown.length, 1); draw(); }
+  else if (e.key === "Enter") run(sel);
+});
+
+/* ---------- landing / intro ---------- */
+(function () {
+  const intro = $("#intro");
+  if (location.hash.length > 1) { intro.remove(); document.body.classList.remove("intro-on"); return; }
+  const btn = $("#dive");
+  btn.focus({ preventScroll: true });
+  btn.addEventListener("click", () => {
+    intro.classList.add("go");
+    document.body.classList.add("entered");
+    setTimeout(() => { document.body.classList.remove("intro-on"); scrollTo(0, 0); say(says.home, 3000); }, calm ? 0 : 700);
+    setTimeout(() => intro.remove(), calm ? 0 : 1400);
+  });
+})();
+
+
+/* ---------- landing: 12 live characters ---------- */
+const LANDING_CHARS = Array.from({ length: 12 }, (_, i) => `assets/landing/char-${i + 1}.png`); // put your 12 file names here
+const AREA_X = [0.04, 0.96];
+(function () {
+  if (location.hash.length > 1) return;
+  const box = $("#lchars"), W = innerWidth, H = innerHeight;
+  const base = Math.min(190, Math.max(70, W * .125));
+  const X0 = W * AREA_X[0], X1 = W * AREA_X[1], Y0 = H * .02, Y1 = H * .98;
+  const hb = $("#ibox").getBoundingClientRect();
+  const hole = { l: hb.left - 20, r: hb.right + 20, t: hb.top - 20, b: hb.bottom + 20 };
+  const placed = [], kinds = ["pace", "hop", "sway", "float"];
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const free = (x, y, w, h) =>
+    !(x + w > hole.l && x < hole.r && y + h > hole.t && y < hole.b) &&
+    placed.every(q => Math.abs((x + w / 2) - (q.x + q.w / 2)) > (w + q.w) / 2 + 8 || Math.abs((y + h / 2) - (q.y + q.h / 2)) > (h + q.h) / 2 + 8);
+  const cx = W / 2, cy = H / 2, n = LANDING_CHARS.length;
+  const els = LANDING_CHARS.map((src, i) => {
+    const w = base * (.9 + Math.random() * .2), h = w * 1.4;
+    const a = -Math.PI / 2 + i * (2 * Math.PI / n) + (Math.random() - .5) * .3;
+    const f = .6 + Math.random() * .4;
+    const tx = clamp(cx + ((X1 - X0) / 2 - w / 2) * f * Math.cos(a) - w / 2, X0, X1 - w);
+    const ty = clamp(cy + (H * .47 - h / 2) * f * Math.sin(a) - h / 2, Y0, Y1 - h);
+    let x = tx, y = ty;
+    for (let k = 0; k < 160; k++) {
+      const rad = k * 4, ang = Math.random() * 6.283;
+      const px = clamp(tx + Math.cos(ang) * rad, X0, X1 - w), py = clamp(ty + Math.sin(ang) * rad, Y0, Y1 - h);
+      if (free(px, py, w, h)) { x = px; y = py; break; }
+    }
+    placed.push({ x, y, w, h });
+    const el = document.createElement("div");
+    el.className = "lc " + kinds[i % 4];
+    el.style.cssText = `left:${x}px;top:${y}px;--w:${w}px;--r:${25 + Math.random() * 30}px;--t:${(1.6 + Math.random() * 1.6).toFixed(2)}s;--dl:${(-Math.random() * 3).toFixed(2)}s`;
+    el.innerHTML = `<div class="lcw"><img src="${esc(src)}" alt="" draggable="false"></div>`;
+    el.querySelector("img").onerror = () => el.remove();
+    el.addEventListener("pointerenter", () => { el.classList.remove("hit"); void el.offsetWidth; el.classList.add("hit"); });
+    el.addEventListener("animationend", e => { if (e.animationName === "lcjump") el.classList.remove("hit"); });
+    box.appendChild(el);
+    setTimeout(() => el.classList.add("on"), 150 + i * 110);
+    return { el, kind: kinds[i % 4] };
+  });
+  if (!calm && hoverCap) addEventListener("pointermove", e => {
+    if (!box.isConnected) return;
+    els.forEach(o => {
+      if (!o.el.isConnected) return;
+      const r = o.el.getBoundingClientRect(), dx = e.clientX - (r.left + r.width / 2), pace = o.kind === "pace";
+      o.el.style.transform = `${pace ? "" : `scaleX(${dx < 0 ? -1 : 1}) `}rotate(${Math.max(-8, Math.min(8, dx / 40)) * (dx < 0 && !pace ? -1 : 1)}deg)`;
+    });
+  }, { passive: true });
+})();
 </script>
 </body>
 </html>
